@@ -1,21 +1,16 @@
 {
-  "generated_at": "2026-12-02T10:47:24Z",
+  "generated_at": "2026-12-03T15:02:03Z",
   "window_days": 30,
   "site": "aarondelaycounseling.com",
   "totals": {
-    "pageviews": 130,
-    "visits": 110
+    "pageviews": 120,
+    "visits": 100
   },
   "previous": {
-    "pageviews": 280,
-    "visits": 190
+    "pageviews": 290,
+    "visits": 200
   },
   "by_date": [
-    {
-      "date": "2026-11-02",
-      "pageviews": 10,
-      "visits": 10
-    },
     {
       "date": "2026-11-05",
       "pageviews": 10,
@@ -71,8 +66,8 @@
     {
       "name": "/",
       "label": "Home",
-      "pageviews": 60,
-      "visits": 60
+      "pageviews": 50,
+      "visits": 50
     },
     {
       "name": "/reset/",
@@ -135,28 +130,22 @@
       "label": "l.instagram.com",
       "pageviews": 10,
       "visits": 10
-    },
-    {
-      "name": "www.facebook.com",
-      "label": "www.facebook.com",
-      "pageviews": 10,
-      "visits": 10
     }
   ],
   "countries": [
     {
       "name": "US",
       "label": "US",
-      "pageviews": 130,
-      "visits": 110
+      "pageviews": 120,
+      "visits": 100
     }
   ],
   "devices": [
     {
       "name": "mobile",
       "label": "mobile",
-      "pageviews": 110,
-      "visits": 90
+      "pageviews": 100,
+      "visits": 80
     },
     {
       "name": "desktop",
@@ -187,12 +176,6 @@
     {
       "name": "Unknown",
       "label": "Unknown",
-      "pageviews": 10,
-      "visits": 10
-    },
-    {
-      "name": "Facebook",
-      "label": "Facebook",
       "pageviews": 10,
       "visits": 10
     }
