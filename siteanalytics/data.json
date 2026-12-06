@@ -1,21 +1,16 @@
 {
-  "generated_at": "2026-12-05T20:26:36Z",
+  "generated_at": "2026-12-06T20:27:56Z",
   "window_days": 30,
   "site": "aarondelaycounseling.com",
   "totals": {
-    "pageviews": 110,
-    "visits": 100
+    "pageviews": 100,
+    "visits": 90
   },
   "previous": {
-    "pageviews": 270,
-    "visits": 180
+    "pageviews": 250,
+    "visits": 190
   },
   "by_date": [
-    {
-      "date": "2026-11-06",
-      "pageviews": 10,
-      "visits": 10
-    },
     {
       "date": "2026-11-07",
       "pageviews": 20,
@@ -67,8 +62,8 @@
     {
       "name": "/reset/",
       "label": "Free reset (opt-in)",
-      "pageviews": 30,
-      "visits": 30
+      "pageviews": 20,
+      "visits": 20
     },
     {
       "name": "/thanks/",
@@ -99,8 +94,8 @@
     {
       "name": "(direct)",
       "label": "(direct)",
-      "pageviews": 30,
-      "visits": 30
+      "pageviews": 20,
+      "visits": 20
     },
     {
       "name": "www.google.com",
@@ -131,16 +126,16 @@
     {
       "name": "US",
       "label": "US",
-      "pageviews": 110,
-      "visits": 100
+      "pageviews": 100,
+      "visits": 90
     }
   ],
   "devices": [
     {
       "name": "mobile",
       "label": "mobile",
-      "pageviews": 90,
-      "visits": 80
+      "pageviews": 80,
+      "visits": 70
     },
     {
       "name": "desktop",
@@ -153,8 +148,8 @@
     {
       "name": "MobileSafari",
       "label": "MobileSafari",
-      "pageviews": 60,
-      "visits": 60
+      "pageviews": 50,
+      "visits": 50
     },
     {
       "name": "Chrome",
@@ -176,8 +171,8 @@
     }
   ],
   "funnel": {
-    "reset_views": 30,
+    "reset_views": 20,
     "thanks_views": 10,
-    "rate": 0.3333
+    "rate": 0.5
   }
 }
