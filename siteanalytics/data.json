@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:27:56Z",
+  "generated_at": "2026-12-08T01:56:46Z",
   "window_days": 30,
   "site": "aarondelaycounseling.com",
   "totals": {
@@ -7,15 +7,10 @@
     "visits": 90
   },
   "previous": {
-    "pageviews": 250,
-    "visits": 190
+    "pageviews": 260,
+    "visits": 200
   },
   "by_date": [
-    {
-      "date": "2026-11-07",
-      "pageviews": 20,
-      "visits": 20
-    },
     {
       "date": "2026-11-10",
       "pageviews": 10,
@@ -50,20 +45,24 @@
       "date": "2026-11-22",
       "pageviews": 10,
       "visits": 10
+    },
+    {
+      "date": "2026-12-07",
+      "pageviews": 10,
+      "visits": 10
+    },
+    {
+      "date": "2026-12-08",
+      "pageviews": 10,
+      "visits": 10
     }
   ],
   "pages": [
     {
       "name": "/",
       "label": "Home",
-      "pageviews": 50,
-      "visits": 50
-    },
-    {
-      "name": "/reset/",
-      "label": "Free reset (opt-in)",
-      "pageviews": 20,
-      "visits": 20
+      "pageviews": 70,
+      "visits": 70
     },
     {
       "name": "/thanks/",
@@ -72,8 +71,8 @@
       "visits": 0
     },
     {
-      "name": "/speaking/",
-      "label": "For churches",
+      "name": "/reset/",
+      "label": "Free reset (opt-in)",
       "pageviews": 10,
       "visits": 10
     },
@@ -126,8 +125,14 @@
     {
       "name": "US",
       "label": "US",
-      "pageviews": 100,
-      "visits": 90
+      "pageviews": 90,
+      "visits": 80
+    },
+    {
+      "name": "DE",
+      "label": "DE",
+      "pageviews": 10,
+      "visits": 10
     }
   ],
   "devices": [
@@ -148,8 +153,8 @@
     {
       "name": "MobileSafari",
       "label": "MobileSafari",
-      "pageviews": 50,
-      "visits": 50
+      "pageviews": 40,
+      "visits": 40
     },
     {
       "name": "Chrome",
@@ -164,6 +169,12 @@
       "visits": 10
     },
     {
+      "name": "ChromeMobile",
+      "label": "ChromeMobile",
+      "pageviews": 10,
+      "visits": 10
+    },
+    {
       "name": "Unknown",
       "label": "Unknown",
       "pageviews": 10,
@@ -171,8 +182,8 @@
     }
   ],
   "funnel": {
-    "reset_views": 20,
+    "reset_views": 10,
     "thanks_views": 10,
-    "rate": 0.5
+    "rate": 1.0
   }
 }
