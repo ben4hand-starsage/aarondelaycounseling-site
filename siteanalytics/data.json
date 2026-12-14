@@ -1,21 +1,16 @@
 {
-  "generated_at": "2026-12-13T04:21:29Z",
+  "generated_at": "2026-12-14T03:45:03Z",
   "window_days": 30,
   "site": "aarondelaycounseling.com",
   "totals": {
-    "pageviews": 70,
-    "visits": 60
+    "pageviews": 50,
+    "visits": 50
   },
   "previous": {
-    "pageviews": 220,
-    "visits": 190
+    "pageviews": 230,
+    "visits": 200
   },
   "by_date": [
-    {
-      "date": "2026-11-13",
-      "pageviews": 20,
-      "visits": 10
-    },
     {
       "date": "2026-11-15",
       "pageviews": 10,
@@ -48,18 +43,6 @@
       "label": "Home",
       "pageviews": 50,
       "visits": 50
-    },
-    {
-      "name": "/thanks/",
-      "label": "Reset delivered",
-      "pageviews": 10,
-      "visits": 0
-    },
-    {
-      "name": "/reset/",
-      "label": "Free reset (opt-in)",
-      "pageviews": 10,
-      "visits": 10
     }
   ],
   "referrers": [
@@ -76,18 +59,6 @@
       "visits": 20
     },
     {
-      "name": "linkdm.co",
-      "label": "linkdm.co",
-      "pageviews": 10,
-      "visits": 10
-    },
-    {
-      "name": "aarondelaycounseling.com",
-      "label": "aarondelaycounseling.com",
-      "pageviews": 10,
-      "visits": 0
-    },
-    {
       "name": "www.google.com",
       "label": "www.google.com",
       "pageviews": 10,
@@ -98,8 +69,8 @@
     {
       "name": "US",
       "label": "US",
-      "pageviews": 60,
-      "visits": 50
+      "pageviews": 40,
+      "visits": 40
     },
     {
       "name": "DE",
@@ -112,8 +83,8 @@
     {
       "name": "mobile",
       "label": "mobile",
-      "pageviews": 60,
-      "visits": 50
+      "pageviews": 40,
+      "visits": 40
     },
     {
       "name": "desktop",
@@ -130,12 +101,6 @@
       "visits": 30
     },
     {
-      "name": "Instagram",
-      "label": "Instagram",
-      "pageviews": 20,
-      "visits": 10
-    },
-    {
       "name": "ChromeMobile",
       "label": "ChromeMobile",
       "pageviews": 10,
@@ -149,8 +114,8 @@
     }
   ],
   "funnel": {
-    "reset_views": 10,
-    "thanks_views": 10,
-    "rate": 1.0
+    "reset_views": 0,
+    "thanks_views": 0,
+    "rate": null
   }
 }
