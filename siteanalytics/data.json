@@ -1,21 +1,16 @@
 {
-  "generated_at": "2026-12-17T17:54:25Z",
+  "generated_at": "2026-12-18T17:42:06Z",
   "window_days": 30,
   "site": "aarondelaycounseling.com",
   "totals": {
-    "pageviews": 40,
-    "visits": 40
+    "pageviews": 30,
+    "visits": 30
   },
   "previous": {
-    "pageviews": 220,
-    "visits": 190
+    "pageviews": 230,
+    "visits": 200
   },
   "by_date": [
-    {
-      "date": "2026-11-18",
-      "pageviews": 10,
-      "visits": 10
-    },
     {
       "date": "2026-11-22",
       "pageviews": 10,
@@ -36,8 +31,8 @@
     {
       "name": "/",
       "label": "Home",
-      "pageviews": 40,
-      "visits": 40
+      "pageviews": 30,
+      "visits": 30
     }
   ],
   "referrers": [
@@ -46,12 +41,6 @@
       "label": "(direct)",
       "pageviews": 20,
       "visits": 20
-    },
-    {
-      "name": "m.facebook.com",
-      "label": "m.facebook.com",
-      "pageviews": 10,
-      "visits": 10
     },
     {
       "name": "www.google.com",
@@ -64,8 +53,8 @@
     {
       "name": "US",
       "label": "US",
-      "pageviews": 30,
-      "visits": 30
+      "pageviews": 20,
+      "visits": 20
     },
     {
       "name": "DE",
@@ -78,8 +67,8 @@
     {
       "name": "mobile",
       "label": "mobile",
-      "pageviews": 30,
-      "visits": 30
+      "pageviews": 20,
+      "visits": 20
     },
     {
       "name": "desktop",
@@ -90,12 +79,6 @@
   ],
   "browsers": [
     {
-      "name": "MobileSafari",
-      "label": "MobileSafari",
-      "pageviews": 20,
-      "visits": 20
-    },
-    {
       "name": "ChromeMobile",
       "label": "ChromeMobile",
       "pageviews": 10,
@@ -104,6 +87,12 @@
     {
       "name": "Chrome",
       "label": "Chrome",
+      "pageviews": 10,
+      "visits": 10
+    },
+    {
+      "name": "MobileSafari",
+      "label": "MobileSafari",
       "pageviews": 10,
       "visits": 10
     }
