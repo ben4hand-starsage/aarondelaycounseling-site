@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:00:23Z",
+  "generated_at": "2026-12-20T17:18:07Z",
   "window_days": 30,
   "site": "aarondelaycounseling.com",
   "totals": {
@@ -7,18 +7,35 @@
     "visits": 30
   },
   "previous": {
-    "pageviews": 0,
-    "visits": 0
+    "pageviews": 220,
+    "visits": 190
   },
-  "by_date": [],
-  "pages": [],
-  "referrers": [
+  "by_date": [
     {
-      "name": "aarondelaycounseling.com",
-      "label": "aarondelaycounseling.com",
-      "pageviews": 20,
-      "visits": 0
+      "date": "2026-11-22",
+      "pageviews": 10,
+      "visits": 10
     },
+    {
+      "date": "2026-12-07",
+      "pageviews": 10,
+      "visits": 10
+    },
+    {
+      "date": "2026-12-08",
+      "pageviews": 10,
+      "visits": 10
+    }
+  ],
+  "pages": [
+    {
+      "name": "/",
+      "label": "Home",
+      "pageviews": 30,
+      "visits": 30
+    }
+  ],
+  "referrers": [
     {
       "name": "(direct)",
       "label": "(direct)",
@@ -50,8 +67,14 @@
     {
       "name": "mobile",
       "label": "mobile",
-      "pageviews": 100,
-      "visits": 100
+      "pageviews": 20,
+      "visits": 20
+    },
+    {
+      "name": "desktop",
+      "label": "desktop",
+      "pageviews": 10,
+      "visits": 10
     }
   ],
   "browsers": [
